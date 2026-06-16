@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"8958c5dd9bb1336e","type":"text","text":"","x":-475,"y":-30,"width":250,"height":60},
+		{"id":"e3a179b2d2ea5199","type":"text","text":"","x":-260,"y":-200,"width":250,"height":60},
+		{"id":"3ca7da9686e47ed6","type":"text","text":"","x":-311,"y":-211,"width":250,"height":60},
+		{"id":"37a92d5742bdd792","type":"file","file":"20_Areas/英语六级/英语六级 - 刘晓艳课程笔记.md","x":-80,"y":-80,"width":400,"height":400},
+		{"id":"950907a165f79691","x":-550,"y":80,"width":400,"height":400,"type":"file","file":"30_Resources/软件工程/系统交付能力差距.md"}
+	],
+	"edges":[
+		{"id":"ea4a61fe36da2be8","fromNode":"37a92d5742bdd792","fromSide":"top","toNode":"e3a179b2d2ea5199","toSide":"top"},
+		{"id":"0c0ffe273bef970c","fromNode":"e3a179b2d2ea5199","fromSide":"top","toNode":"8958c5dd9bb1336e","toSide":"top"}
+	]
+}

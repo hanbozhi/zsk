@@ -1,0 +1,196 @@
+{
+  "main": {
+    "id": "d6238d8eda2dd930",
+    "type": "split",
+    "children": [
+      {
+        "id": "6e1fe96d4208bf5b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "08b9373ab53bcbbe",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "90d5b90592978a44",
+    "type": "split",
+    "children": [
+      {
+        "id": "dc06ad3d68fb9cd6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c57a20d71db89b5c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "ddf20586c4c6b02c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "c3fbc72445b5f1cd",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "344a4c95da3cdef6",
+    "type": "split",
+    "children": [
+      {
+        "id": "18771ed7fc443861",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "98648e3a13ffabfb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "有可能提问到的问题.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "有可能提问到的问题 的反向链接列表"
+            }
+          },
+          {
+            "id": "8fc9d8c12d887d57",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "有可能提问到的问题.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "有可能提问到的问题 的出链列表"
+            }
+          },
+          {
+            "id": "729d1944006194bc",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "1146041bd94fa3a2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "e74fba9b718c2512",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "有可能提问到的问题.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "有可能提问到的问题 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "08b9373ab53bcbbe",
+  "lastOpenFiles": [
+    "未命名 1.base",
+    "未命名.base",
+    "未命名/未命名.md",
+    "工作量评价.md",
+    "未命名",
+    "专家提问及回答.md",
+    "有可能提问到的问题.md",
+    "第一次.md",
+    "答辩准备全部流程.md",
+    "答辩视频录制.md",
+    "第二次.md"
+  ]
+}
